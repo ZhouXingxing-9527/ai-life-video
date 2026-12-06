@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+.env
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# Local auth helpers and verification screenshots — never commit
+runcomfy-auth.json
+poll-auth.sh
+check-*.jpg
+check2-*.jpg
+v1-*.jpg
